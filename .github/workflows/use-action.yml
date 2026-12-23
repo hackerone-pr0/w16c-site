@@ -1,0 +1,8 @@
+name: use action
+on: workflow_dispatch
+permissions: {}
+jobs:
+  j:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: h1-pr0-org/w16c-theme@v1.0.0

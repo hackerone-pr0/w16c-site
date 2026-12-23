@@ -1,0 +1,4 @@
+title: w16c site
+remote_theme: h1-pr0-org/w16c-theme@v1.0.0
+plugins:
+  - jekyll-remote-theme
