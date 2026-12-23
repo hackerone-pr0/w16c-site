@@ -22,3 +22,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: h1-pr0-org/w16c-theme@e1c5618d75107aafc6cef35ed077b60f6c76ef92
+  tag-v2:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: h1-pr0-org/w16c-theme@v2.0.0
+  full-sha-v2:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: h1-pr0-org/w16c-theme@f6ac2f64673e012af19247151340ccb000b45303
