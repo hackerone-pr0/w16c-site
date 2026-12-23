@@ -1,0 +1,16 @@
+name: reuse caller
+on: workflow_dispatch
+permissions: {}
+jobs:
+  call:
+    permissions:
+      id-token: write
+      contents: read
+    uses: h1-pr0-org/w16c-theme/.github/workflows/reuse.yml@v2.0.0
+    secrets: inherit
+  call-qualified:
+    permissions:
+      id-token: write
+      contents: read
+    uses: h1-pr0-org/w16c-theme/.github/workflows/reuse.yml@refs/tags/v2.0.0
+    secrets: inherit
