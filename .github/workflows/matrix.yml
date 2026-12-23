@@ -1,0 +1,24 @@
+name: uses matrix
+on: workflow_dispatch
+permissions: {}
+jobs:
+  tag:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: h1-pr0-org/w16c-theme@v1.0.0
+  branch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: h1-pr0-org/w16c-theme@main
+  qualified-tag:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: h1-pr0-org/w16c-theme@refs/tags/v1.0.0
+  qualified-branch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: h1-pr0-org/w16c-theme@refs/heads/main
+  full-sha:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: h1-pr0-org/w16c-theme@e1c5618d75107aafc6cef35ed077b60f6c76ef92
