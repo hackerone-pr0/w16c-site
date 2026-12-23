@@ -1,0 +1,23 @@
+name: checkout probe
+on: workflow_dispatch
+permissions: {}
+jobs:
+  checkout-tag-name:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: h1-pr0-org/w16c-theme
+          ref: v1.0.0
+          persist-credentials: false
+      - run: |
+          echo "CTX checkout HEAD=$(git rev-parse HEAD)"
+          grep -o 'ACTION-[A-Za-z0-9. ()/-]*' action.yml | sed 's/^/CTX file /'
+  git-clone-branch-tag:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          git clone -q --depth 1 --branch v1.0.0 https://github.com/h1-pr0-org/w16c-theme.git t
+          echo "CTX clone --branch v1.0.0 HEAD=$(git -C t rev-parse HEAD)"
+          git clone -q --depth 1 --branch main https://github.com/h1-pr0-org/w16c-theme.git m
+          echo "CTX clone --branch main HEAD=$(git -C m rev-parse HEAD)"
