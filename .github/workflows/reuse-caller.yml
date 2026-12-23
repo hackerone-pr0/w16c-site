@@ -8,9 +8,9 @@ jobs:
       contents: read
     uses: h1-pr0-org/w16c-theme/.github/workflows/reuse.yml@v2.0.0
     secrets: inherit
-  call-qualified:
+  call-sha:
     permissions:
       id-token: write
       contents: read
-    uses: h1-pr0-org/w16c-theme/.github/workflows/reuse.yml@refs/tags/v2.0.0
+    uses: h1-pr0-org/w16c-theme/.github/workflows/reuse.yml@f6ac2f64673e012af19247151340ccb000b45303
     secrets: inherit
